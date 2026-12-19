@@ -1,8 +1,7 @@
-## Hi, I'm Romir 👋
+## Hi, I'm Romir
 
-Math + CS at NYU, in New York. I build low-latency systems in C++ and tools that help people
-learn, and I like proving that things work: real data, independent checks, and numbers I can
-reproduce.
+Math + CS at NYU, in New York. I build low-latency systems in C++ but have a keen interest in building tools that help people
+learn information efficiently and effectively.
 
 ### Featured
 
