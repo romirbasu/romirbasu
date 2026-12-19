@@ -19,6 +19,17 @@ lock-free queue between threads.
 
 <a href="https://github.com/romirbasu/itch-order-book"><img src="https://github.com/romirbasu/itch-order-book/raw/main/docs/img/live_orders_20190130.svg" width="720" alt="Live orders across all Nasdaq books on 30 January 2019, with a drop before the 14:00 FOMC statement"></a>
 
+**[impossible-to-cheat](https://github.com/romirbasu/impossible-to-cheat)** · Next.js, TypeScript, Postgres · [live demo](https://impossible-to-cheat.vercel.app)
+
+STEM homework that times every question on the server and then verifies with short timed checks
+on the same concepts, so a professor can see when homework accuracy doesn't match what a student
+can do on their own.
+
+- A rule-based integrity score where **every point maps to a plain-English reason**. Flags are
+  professor-only and never change a grade.
+- **Canvas LTI 1.3**: OIDC launch, grade passback, deep linking and dynamic registration.
+- 230 tests, CI on every pull request, and a live demo with a simulated class of 25 students.
+
 **[romemory](https://github.com/romirbasu/romemory)** · TypeScript, C++ → WebAssembly
 
 A RemNote plugin that turns what you study with Claude into flashcards, then uses the FSRS-5
@@ -26,5 +37,5 @@ memory model to estimate how much you'll remember on exam day and plan what to r
 
 ### Tools I use
 
-C++20/23 · Python · TypeScript · CMake · GoogleTest · Google Benchmark · GitHub Actions ·
+C++20/23 · Python · TypeScript · Next.js · PostgreSQL · CMake · GoogleTest · Google Benchmark · GitHub Actions ·
 AddressSanitizer / ThreadSanitizer
